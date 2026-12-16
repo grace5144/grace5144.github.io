@@ -102,7 +102,7 @@
             --cip-gold: #C8A962;
         }
 
-        * {
+- {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -498,6 +498,71 @@
             background-color: rgba(156, 145, 127, 0.12);
         }
 
+        /* AI 온라인 플랫폼 구축 강의 쇼케이스 스타일 */
+        .edu-visual {
+            background: linear-gradient(135deg, #1A1A1A 0%, #2E2B26 100%);
+        }
+
+        .edu-emblem-ring {
+            background-color: rgba(26, 26, 26, 0.9);
+        }
+
+        .edu-eyebrow {
+            color: var(--accent-color);
+        }
+
+        .lecture-steps {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .lecture-steps li {
+            background-color: rgba(239, 235, 226, 0.45);
+            border: 1px solid var(--border-light);
+            border-radius: 10px;
+            padding: 13px 16px;
+        }
+
+        .lecture-steps .step-title {
+            display: block;
+            font-size: 0.92rem;
+            font-weight: 500;
+            color: var(--text-main);
+            margin-bottom: 4px;
+            word-break: keep-all;
+        }
+
+        .lecture-steps .step-desc {
+            display: block;
+            font-size: 0.84rem;
+            color: var(--text-sub);
+            font-weight: 300;
+            line-height: 1.55;
+            word-break: keep-all;
+        }
+
+        .btn-edu-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--text-main);
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            padding: 12px 22px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-edu-primary:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-2px);
+        }
+
         .portfolio-grid {
             display: grid;
             grid-template-columns: 1fr;
@@ -883,6 +948,58 @@
                         </a>
                         <a href="https://naver.me/GXF12j4J" target="_blank" rel="noopener noreferrer" class="btn-cip-outline">
                             <i class="fa-solid fa-file-lines"></i> 사업성 검토 및 B2B 제휴 문의
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI 영상제작 및 온라인 플랫폼 구축 강의 쇼케이스 섹션 -->
+    <section id="ai-lecture" class="reveal" style="padding-top: 0;">
+        <div class="container">
+            <span class="section-label">ai education &amp; workshop</span>
+            <h2 class="section-title">AI를 활용한 온라인 플랫폼 구축 강의</h2>
+
+            <div class="own-media-card">
+                <div class="own-media-visual edu-visual">
+                    <div class="cip-emblem-ring edu-emblem-ring">
+                        <span class="cip-emblem-text">AI</span>
+                    </div>
+                    <h3>AI 실무 구축 워크숍</h3>
+                    <span>Video &amp; Online Platform</span>
+                </div>
+                <div class="own-media-body">
+                    <span class="own-media-eyebrow edu-eyebrow">PRACTICAL WORKSHOP · DIGITAL TRANSFORMATION</span>
+                    <h3 class="own-media-heading">AI를 활용한 영상제작 및 온라인 플랫폼 구축 실무 과정</h3>
+                    <p class="own-media-text">
+                        소상공인 모임, 기업인 단체, 협회·기관 임직원을 대상으로 AI 도구를 활용해 외주 의존도를 낮추고 
+                        자체적인 온라인 홍보와 고객 소통 창구를 직접 구축하는 실전 실습형 강의입니다.
+                    </p>
+                    <ul class="lecture-steps">
+                        <li>
+                            <span class="step-title">1단계, 정적 홈페이지 직접 구축</span>
+                            <span class="step-desc">AI 도구와 기본 웹 호스팅을 활용해 외주 의뢰 없이 기업·브랜드 공식 온라인 대문을 직접 완성합니다.</span>
+                        </li>
+                        <li>
+                            <span class="step-title">2단계, 네이버 홈페이지형 블로그 구축</span>
+                            <span class="step-desc">업종·지역 검색 노출과 잠재 고객 유입을 높이는 브랜드형 블로그 세팅 및 콘텐츠 운영법을 익힙니다.</span>
+                        </li>
+                        <li>
+                            <span class="step-title">3단계, AI 활용 영상 제작 및 유튜브 채널 운영</span>
+                            <span class="step-desc">AI를 활용한 실무 홍보영상 제작부터 공식 유튜브 채널 개설 및 운영 기초까지 단계별로 실습합니다.</span>
+                        </li>
+                        <li>
+                            <span class="step-title">4단계, 고객 소통 및 회원·DB 관리 플랫폼 활용</span>
+                            <span class="step-desc">상담 문의 응대, 공지 전달, 고객·회원 데이터를 체계적으로 관리하는 온라인 운영 시스템을 구축합니다.</span>
+                        </li>
+                    </ul>
+                    <div class="own-media-actions">
+                        <a href="mailto:hobitcompany@gmail.com?subject=%5B%EA%B0%95%EC%9D%98%EB%AC%B8%EC%9D%98%5D%20AI%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EA%B5%AC%EC%B6%95%20%EA%B0%95%EC%9D%98" class="btn-edu-primary">
+                            <i class="fa-solid fa-chalkboard-user"></i> 단체·기업 출강 및 커리큘럼 문의
+                        </a>
+                        <a href="tel:01081030620" class="btn-cip-outline">
+                            <i class="fa-solid fa-phone"></i> 교육 일정 유선 상담
                         </a>
                     </div>
                 </div>
